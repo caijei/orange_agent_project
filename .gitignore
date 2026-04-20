@@ -1,19 +1,19 @@
 # ===== 前端 =====
-frontend/node_modules/       # 依赖包，体积巨大不需要上传
-frontend/dist/               # 打包产物
-frontend/.env.local          # 本地环境变量
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
 
 # ===== 后端 =====
 backend/__pycache__/
 backend/*.pyc
-backend/.env                 # API Key 等敏感信息，绝对不要上传
-backend/temp_images/         # 临时图片
-backend/chroma_db/           # 向量数据库本地文件
+backend/.env
+backend/temp_images/
+backend/chroma_db/
 
 #文件
 
-docs/                       # 文档文件夹，可能包含大量图片等资源
-docs_clean/                 # 清理后的文档文件夹，可能包含大量图片等资源
+docs/
+docs_clean/
 # ===== 系统文件 =====
-.DS_Store                    # Mac 系统文件
-Thumbs.db                    # Windows 系统文件
+.DS_Store                    
+Thumbs.db                    
