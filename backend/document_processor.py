@@ -393,7 +393,7 @@ if __name__ == '__main__':
     )
 
     # 第一步：生成 chunk 文件，手动修改
-    #processor.generate_chunks_from_markdown_directory(markdown_dir)
+    processor.generate_chunks_from_markdown_directory(markdown_dir)
 
     # 第二步：手动修改 chunks 目录中的 json 后，再取消下面这行注释执行入库
-    processor.build_vectorstore_from_chunk_directory(chunk_dir)
+    #processor.build_vectorstore_from_chunk_directory(chunk_dir)
